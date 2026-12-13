@@ -1,0 +1,104 @@
+
+body {
+    padding: 0;
+    margin: 0 auto;
+    border: 0;
+    /* width: 100%; */
+}
+
+/* ------------------------------- HEADER ------------------------------- */
+.header {
+
+    background-image: url("images/2.avif");
+    background-size: cover;
+    font-family: "Smythe", serif;
+    font-size: 39px;
+    
+    /* FONT */
+    font-family: "Smythe", system-ui;
+    font-weight: 400;
+    font-style: regular;
+    color: red;
+
+    padding: 46px 0px 70px 46px;
+    margin-bottom: 67px;
+}
+
+.headerTitle {
+    margin-bottom: 19px;
+    margin-top: 0;
+}
+
+.headerSubTitle {
+    margin-top: 19px;
+}
+
+/* ------------------------------- MENU ------------------------------- */
+.pizza,
+.burger,
+.beer {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 3px solid red;
+    margin: 0 46px;
+    margin-bottom: 51px;
+}
+
+/* ------------------------------- *-logo-info, *-add ------------------------------- */
+
+.pizza-logo-info,
+.burger-logo-info,
+.beer-logo-info {
+    display: flex;  
+    gap: 15px;
+}
+
+.pizza-add,
+.burger-add,
+.beer-add {
+    color: rgb(195, 127, 255);
+    border-radius: 100%;
+    border: 2px solid red;
+}
+
+/* ------------------------------- *-logo-info: { *-logo, *-info } ------------------------------- */
+
+.pizza-logo,
+.burger-logo,
+.beer-logo {
+    color: aqua;
+}
+
+.pizza-info,
+.burger-info,
+.beer-info {
+    color: hotpink;
+}
+
+/* ------------------------------- *-info: { *-text, *ingredients, *-cost } ------------------------------- */
+
+.pizza-text,
+.burger-text,
+.beer-text
+{
+    font-size: 28px;
+}
+
+.pizza-ingredients,
+.burger-ingredients,
+.beer-ingredients {
+    font-size: 16px;
+}
+
+.pizza-cost,
+.burger-cost,
+.beer-cost {
+    font-size: 20px;
+    margin-bottom: 51px;
+}
+
+/* ------------------------------- PIZZA ------------------------------- */
+
+/* ------------------------------- BURGER ------------------------------- */
+
+/* ------------------------------- BEER ------------------------------- */
