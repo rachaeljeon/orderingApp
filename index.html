@@ -9,7 +9,7 @@
     </head>
     <body>
 
-        <header class="header">
+        <header>
             <div class="headerTitle">
                 Rachael's Diner
             </div>
@@ -18,71 +18,105 @@
             </div>
         </header>
 
-        <main>
+        <main class="information">
 
-            <section class="pizza">
-                <div class="pizza-logo-info">
-                    <div class="pizza-logo">
-                        Pizza Logo
-                    </div>
-                    <div class="pizza-info">
-                        <div class="pizza-text">
-                            Pizza
+            <section class="mushroom">
+                <div class="mushroom-logo-info">
+                    <div class="mushroom-logo">🍄‍🟫</div>
+                    <div class="mushroom-info">
+                        <div class="mushroom-text">
+                            mushroom
                         </div>
-                        <div class="pizza-ingredients">
+                        <div class="mushroom-ingredients">
                             pepperoni, mushroom, mozarella 
                         </div>
-                        <div class="pizza-cost">
+                        <div class="mushroom-cost">
                             $14
                         </div>
                     </div>
                 </div>
-                <div class="pizza-add">
-                    +
-                </div>
+                <div class="mushroom-add-button" id="mushroom-add-button">+</div>
             </section>
 
-            <section class="burger">
-                <div class="burger-logo-info">
-                    <div class="burger-logo">
-                        Burger Logo
+            <section class="stew">
+                <div class="stew-logo-info">
+                    <div class="stew-logo">
+                        🥘
                     </div>
-                    <div class="burger-info">
-                        <div class="burger-text">
-                            Hamburger
+                    <div class="stew-info">
+                        <div class="stew-text">
+                            Stew
                         </div>
-                        <div class="burger-ingredients">
+                        <div class="stew-ingredients">
                             beef, cheese, lettuce 
                         </div>
-                        <div class="burger-cost">
+                        <div class="stew-cost">
                             $12
                         </div>
                     </div>
                 </div>
-                <div class="burger-add">
+                <div class="stew-add-button" id="stew-add-button">
                     +
                 </div>
             </section>
 
-            <section class="beer">
-                <div class="beer-logo-info">
-                    <div class="beer-logo">
-                        Beer Logo
+            <section class="champagne">
+                <div class="champagne-logo-info">
+                    <div class="champagne-logo">
+                        🥂
                     </div>
-                    <div class="beer-info">
-                        <div class="beer-text">
-                            Beer
+                    <div class="champagne-info">
+                        <div class="champagne-text">
+                            champagne
                         </div>
-                        <div class="beer-ingredients">
+                        <div class="champagne-ingredients">
                             grain, hops, yeast, water 
                         </div>
-                        <div class="beer-cost">
+                        <div class="champagne-cost">
                             $12
                         </div>
                     </div>
                 </div>
-                <div class="beer-add">
+                <div class="champagne-add-button" id="champagne-add-button">
                     +
+                </div>
+            </section>
+
+            <section id="display-order">
+                <div class="your-order">Your order</div>
+                <div class="items-added" id="items-added">
+                    <!-- <div class="mushroom-order-info">
+                        <div class="mushroom-text-added-remove">
+                            <div class="mushroom-text-added">mushroom</div>
+                            <div id="remove-btn">remove</div>
+                        </div>
+                        <div class="mushroom-total-cost">$16</div>
+                    </div>
+                    <div class="stew-order-info">
+                        <div class="stew-text-added-remove">
+                            <div class="stew-text-added">Stew</div>
+                            <div id="remove-btn">remove</div>
+                        </div>
+                        <div class="stew-total-cost">$32</div>
+                    </div>
+                    <div class="champagne-order-info">
+                        <div class="champagne-text-added-remove">
+                            <div class="champagne-text-added">Champagne</div>
+                            <div id="remove-btn">remove</div>
+                        </div>
+                        <div class="champagne-total-cost">$500</div>
+                    </div> -->
+                </div>
+                <div class="total-price-info">
+                    <div class="total-price">
+                        Total price:
+                    </div>
+                    <div class="display-price">
+                        $16
+                    </div>
+                </div>
+                <div class="complete-order-btn" id="complete-order-btn">
+                    Complete order
                 </div>
             </section>
 
@@ -91,7 +125,7 @@
             </footer>
         </main>
 
-        <script src="index.js"></script>
+        <script type="module" src="index.js"></script>
 
     </body>
 </html>
