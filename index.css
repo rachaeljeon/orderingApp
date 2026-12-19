@@ -16,9 +16,9 @@ header {
     
     /* FONT */
     font-family: "Smythe", system-ui;
-    font-weight: 400;
+    font-weight: bold;
     font-style: regular;
-    color: red;
+    color: #065F46;
 
     padding: 46px 0px 70px 46px;
     margin-bottom: 67px;
@@ -62,8 +62,8 @@ main,
 .stew-add-button,
 .champagne-add-button {
     font-family: 'Inter';
+    font-weight: 200;
     font-size: 32px;
-    color: rgb(195, 127, 255);
     border-radius: 100%;
     border: 1.5px solid #DEDEDE;
     align-self: flex-start;
@@ -80,12 +80,6 @@ main,
     margin-right: 31px;
 }
 
-.salad-info,
-.stew-info,
-.champagne-info {
-    color: hotpink;
-}
-
 /* ------------------------------- *-info: { *-text, *ingredients, *-cost } ------------------------------- */
 
 .salad-text,
@@ -99,6 +93,7 @@ main,
 .stew-ingredients,
 .champagne-ingredients {
     font-size: 16px;
+    color: #8B8B8B;
 }
 
 .salad-cost,
@@ -121,6 +116,7 @@ main,
     display: flex;
     justify-content: center;
     font-size: 30px;
+
 }
 
 .salad-order-info,
@@ -274,10 +270,12 @@ input[type="number"]::-webkit-inner-spin-button {
 
     display: none;
     
-    text-align: center;
-    color: #065F46;
     padding: 51px 60px;
-    border: 2px solid red;
+    background-color: #ECFDF5;
+
+    /* FONT */
+    color: #065F46;
+    text-align: center;
     font-size: 32px;
 }
 
