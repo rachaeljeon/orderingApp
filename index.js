@@ -3,6 +3,7 @@ import { order } from "./data.js"
 const saladBtn = document.getElementById('salad-add-button')
 const stewBtn = document.getElementById('stew-add-button')
 const champagneBtn = document.getElementById('champagne-add-button')
+const completeOrderBtn = document.getElementById('complete-order-btn')
 
 saladBtn.addEventListener('click', function() {
     order.salad.count++
@@ -24,6 +25,9 @@ champagneBtn.addEventListener('click', function() {
 // take the parent element to get the ${item}-order-info.style.display = none;
 // })
 
+completeOrderBtn.addEventListener('click', function() {
+    
+})
 
 
 function render() {
