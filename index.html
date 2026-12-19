@@ -119,10 +119,14 @@
                         required
                     >
                     <input
-                        type="number"
+                        type="text"
+                        inputmode="numeric"
                         name="cvv"
+                        id="cvv"
                         placeholder="Enter CVV"
                         pattern="[0-9]{3}"
+                        minlength="3"
+                        maxlength="3"
                         required
                     >
                     <button type="submit" id="pay-btn">Pay</button>

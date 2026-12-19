@@ -188,7 +188,7 @@ main,
 
 .complete-order-btn,
 #pay-btn {
-    margin-top: 53px;
+    margin-top: 46px;
     background-color: #16DB99;
     color: white;
     text-align: center;
@@ -203,37 +203,73 @@ main,
 
 /* ------------------------------- MODAL ------------------------------- */
 .modal {
+
+    display: none;
+
+    /* COLORS */
     box-shadow: 5.19px 5.19px 255.44px 0px #00000080;
     padding: 20px;
+    background-color: #FFFFFF;
 
-    /* position: fixed; */
-    margin: 0;
+    /* POSITION */
+    position: fixed;
+    margin: auto;
     top: 0;
     bottom: 0;
     right: 0;
     left: 0;
-    font-family: 'Verdana';
 
-}
-
-.modal-inner {
+    /* SIZE */
     width: 524px;
-    text-align: center;
+    height: 542px;
+    
+    font-family: 'Verdana';
+    font-weight: bold;
+
 }
 
 .enter-card-details {
+
+    text-align: center;
     font-size: 24px;
 }
 
-input {
-    border: 2px solid greenyellow;
-    margin-top: 23.22px;
-    padding-top: 16.58px;
-    padding-bottom: 13.8px;
-    padding-left: 26.5px;
-    font-size: 20px;
+.enter-card-details {
+    margin-top: 47px;
 }
 
+form {
+
+    display: flex;
+    flex-direction: column;
+    margin-top: 22.78px;
+    /* border: 2px solid greenyellow; */
+
+}
+
+input,
+#pay-btn {
+    border-radius: 3.89px;
+}
+
+input {
+
+    margin-top: 23.22px;
+    padding: 16.58px 0px 13.8px 26.5px;
+    font-size: 20px;
+    border: 1px solid #757575;
+
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+#pay-btn {
+    border: none;
+}
 /* ------------------------------- champagne ------------------------------- */
 
 

@@ -4,6 +4,8 @@ const saladBtn = document.getElementById('salad-add-button')
 const stewBtn = document.getElementById('stew-add-button')
 const champagneBtn = document.getElementById('champagne-add-button')
 const completeOrderBtn = document.getElementById('complete-order-btn')
+const modal = document.getElementById('modal')
+const payBtn = document.getElementById('pay-btn')
 
 saladBtn.addEventListener('click', function() {
     order.salad.count++
@@ -26,9 +28,13 @@ champagneBtn.addEventListener('click', function() {
 // })
 
 completeOrderBtn.addEventListener('click', function() {
-    
+    modal.style.display = 'inline'
 })
 
+payBtn.addEventListener('submit', function() {
+    modal.style.display = 'none'
+    
+})
 
 function render() {
 
