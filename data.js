@@ -4,7 +4,7 @@ const order = {
         count: 0
     },
     stew: {
-        cost: 12,
+        cost: 23,
         count: 0
     },
     champagne: {
