@@ -143,10 +143,10 @@ main,
     font-size: 28px;
 }
 
-.salad-remove,
-.stew-remove,
-.champagne-remove {
-    font-size: 12px;
+#salad-remove,
+#stew-remove,
+#champagne-remove {
+    font-size: 20px;
 }
 
 .salad-added-cost,

@@ -73,10 +73,12 @@ function render() {
             const itemPrice = order[item].cost * order[item].count
             totalPrice += itemPrice
 
+            const capitalizedItem = item.charAt(0).toUpperCase() + item.slice(1)
+
             htmlToAdd += `
                 <div class="${item}-order-info">
                     <div class="${item}-text-added-remove">
-                        <div class="${item}-text-added">${item.toUpperCase(0)}</div>
+                        <div class="${item}-text-added">${capitalizedItem}</div>
                         <div class="remove-btn" id=${item}-remove>remove</div>
                     </div>
                     <div class="${item}-total-cost">${itemPrice}</div>
