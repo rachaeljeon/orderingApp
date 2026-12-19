@@ -34,7 +34,8 @@ header {
 }
 
 main,
-.modal {
+.modal,
+.thank-you {
     margin: 46px;
 }
 
@@ -232,10 +233,8 @@ main,
 
     text-align: center;
     font-size: 24px;
-}
-
-.enter-card-details {
     margin-top: 47px;
+
 }
 
 form {
@@ -270,6 +269,15 @@ input[type="number"]::-webkit-inner-spin-button {
 #pay-btn {
     border: none;
 }
-/* ------------------------------- champagne ------------------------------- */
+/* ------------------------------- Thank You ------------------------------- */
+.thank-you {
 
+    display: none;
+    
+    text-align: center;
+    color: #065F46;
+    padding: 51px 60px;
+    border: 2px solid red;
+    font-size: 32px;
+}
 
