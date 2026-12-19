@@ -60,15 +60,13 @@ document.addEventListener('click', function(e) {
         render()
     }
 
-
-    // get its parent element
-    // console.log(document.getElementById(e.target.id).parentElement)
-// take the parent element to get the ${item}-order-info.style.display = none;
 })
 
 completeOrderBtn.addEventListener('click', function() {
+
     modal.style.display = 'inline'
     console.log('hello')
+
 })
 
 purchaseForm.addEventListener('submit', function(e) {
@@ -87,6 +85,7 @@ purchaseForm.addEventListener('submit', function(e) {
     Thanks, ${name}! Your order is on its way!
     `
     purchaseForm.reset()
+    
 })
 
 cancelBtn.addEventListener('click', function(e){
@@ -95,12 +94,12 @@ cancelBtn.addEventListener('click', function(e){
     purchaseForm.reset()
 
 })
+
 function render() {
 
     let totalPrice = 0
     let htmlToAdd = ``
     
-    // iterate thru order
     for (let item in order) {
         
         if (order[item].count > 0) {
