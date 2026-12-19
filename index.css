@@ -59,11 +59,13 @@ main {
 .mushroom-add-button,
 .stew-add-button,
 .champagne-add-button {
+    font-family: 'Inter';
+    font-size: 32px;
     color: rgb(195, 127, 255);
     border-radius: 100%;
     border: 1.5px solid #DEDEDE;
     align-self: flex-start;
-    padding: 20px 25px;
+    padding: 20px 30px;
 }
 
 /* ------------------------------- *-logo-info: { *-logo, *-info } ------------------------------- */

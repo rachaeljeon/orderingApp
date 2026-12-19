@@ -26,7 +26,7 @@ champagneBtn.addEventListener('click', function() {
 
 function render() {
 
-    
+    let totalPrice = 0
     let htmlToAdd = ``
     
     // iterate thru order
@@ -36,9 +36,8 @@ function render() {
             
             document.getElementById('display-order').style.display = "block"
             
-            console.log("item.count: ", order[item].count)
-            
-            const totalPrice = order[item].cost * order[item].count
+            const itemPrice = order[item].cost * order[item].count
+            totalPrice += itemPrice
 
             htmlToAdd += `
                 <div class="${item}-order-info">
@@ -46,13 +45,13 @@ function render() {
                         <div class="${item}-text-added">${item.toUpperCase(0)}</div>
                         <div id="remove-btn">remove</div>
                     </div>
-                    <div class="${item}-total-cost">${totalPrice}</div>
+                    <div class="${item}-total-cost">${itemPrice}</div>
                 </div>
             `
         }
     }
 
+    document.getElementById('display-price').innerHTML = `${totalPrice}`
     document.getElementById('items-added').innerHTML = htmlToAdd
-    console.log('document.getElementById("items-added").innerHTML: ', document.getElementById('items-added').innerHTML)
     
 }
