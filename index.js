@@ -1,12 +1,11 @@
 import { order } from "./data.js"
 
-const mushroomBtn = document.getElementById('mushroom-add-button')
+const saladBtn = document.getElementById('salad-add-button')
 const stewBtn = document.getElementById('stew-add-button')
 const champagneBtn = document.getElementById('champagne-add-button')
-const removeBtn = document.getElementById('remove-btn')
 
-mushroomBtn.addEventListener('click', function() {
-    order.mushroom.count++
+saladBtn.addEventListener('click', function() {
+    order.salad.count++
     render()
 })
 
@@ -22,7 +21,10 @@ champagneBtn.addEventListener('click', function() {
 
 // removeBtn.addEventListener('click', function() {
 //     console.log("hello remove!")
+// take the parent element to get the ${item}-order-info.style.display = none;
 // })
+
+
 
 function render() {
 
@@ -43,7 +45,7 @@ function render() {
                 <div class="${item}-order-info">
                     <div class="${item}-text-added-remove">
                         <div class="${item}-text-added">${item.toUpperCase(0)}</div>
-                        <div id="remove-btn">remove</div>
+                        <div class="remove-btn" id=${item}-remove>remove</div>
                     </div>
                     <div class="${item}-total-cost">${itemPrice}</div>
                 </div>

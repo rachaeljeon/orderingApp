@@ -38,7 +38,7 @@ main {
 }
 
 /* ------------------------------- MENU ------------------------------- */
-.mushroom,
+.salad,
 .stew,
 .champagne {
     display: flex;
@@ -49,14 +49,14 @@ main {
 
 /* ------------------------------- *-logo-info, *-add-button ------------------------------- */
 
-.mushroom-logo-info,
+.salad-logo-info,
 .stew-logo-info,
 .champagne-logo-info {
     display: flex;  
     gap: 15px;
 }
 
-.mushroom-add-button,
+.salad-add-button,
 .stew-add-button,
 .champagne-add-button {
     font-family: 'Inter';
@@ -70,7 +70,7 @@ main {
 
 /* ------------------------------- *-logo-info: { *-logo, *-info } ------------------------------- */
 
-.mushroom-logo,
+.salad-logo,
 .stew-logo,
 .champagne-logo {
     color: aqua;
@@ -78,7 +78,7 @@ main {
     margin-right: 31px;
 }
 
-.mushroom-info,
+.salad-info,
 .stew-info,
 .champagne-info {
     color: hotpink;
@@ -86,20 +86,20 @@ main {
 
 /* ------------------------------- *-info: { *-text, *ingredients, *-cost } ------------------------------- */
 
-.mushroom-text,
+.salad-text,
 .stew-text,
 .champagne-text
 {
     font-size: 28px;
 }
 
-.mushroom-ingredients,
+.salad-ingredients,
 .stew-ingredients,
 .champagne-ingredients {
     font-size: 16px;
 }
 
-.mushroom-cost,
+.salad-cost,
 .stew-cost,
 .champagne-cost {
     font-size: 20px;
@@ -121,37 +121,37 @@ main {
     font-size: 30px;
 }
 
-.mushroom-order-info,
+.salad-order-info,
 .stew-order-info,
 .champagne-order-info {
     display: flex;
     justify-content: space-between;
 }
 
-.mushroom-text-added-remove,
+.salad-text-added-remove,
 .stew-text-added-remove,
 .champagne-text-added-remove {
     display: flex;
     gap: 15px;
 }
 
-.mushroom-order-info,
+.salad-order-info,
 .stew-order-info,
 .champagne-order-info,
-.mushroom-added,
+.salad-added,
 .stew-added,
 .champagne-added,
 .total-price-info {
     font-size: 28px;
 }
 
-.mushroom-remove,
+.salad-remove,
 .stew-remove,
 .champagne-remove {
     font-size: 12px;
 }
 
-.mushroom-added-cost,
+.salad-added-cost,
 .stew-added-cost,
 .champagne-added-cost {
     font-size: 20px;
@@ -162,7 +162,7 @@ main {
     border-bottom: 2px solid #393333;
 }
 
-#remove-btn {
+.remove-btn {
     color: #BBBBBB;
     font-size: 12px;
     display: flex;

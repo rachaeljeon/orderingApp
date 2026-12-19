@@ -1,5 +1,5 @@
 const order = {
-    mushroom: {
+    salad: {
         cost: 14,
         count: 0
     },
