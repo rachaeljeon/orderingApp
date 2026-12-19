@@ -64,7 +64,11 @@ document.addEventListener('click', function(e) {
 
 completeOrderBtn.addEventListener('click', function() {
 
-    modal.style.display = 'inline'
+    if ((order['salad'].count == 0) && (order['stew'].count == 0) && (order['stew'].count == 0)) {
+        completeOrderBtn.disabled = false
+    } else {
+        modal.style.display = 'inline'
+    }
     console.log('hello')
 
 })
@@ -85,7 +89,7 @@ purchaseForm.addEventListener('submit', function(e) {
     Thanks, ${name}! Your order is on its way!
     `
     purchaseForm.reset()
-    
+
 })
 
 cancelBtn.addEventListener('click', function(e){
