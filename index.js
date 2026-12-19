@@ -4,8 +4,9 @@ const saladBtn = document.getElementById('salad-add-button')
 const stewBtn = document.getElementById('stew-add-button')
 const champagneBtn = document.getElementById('champagne-add-button')
 const completeOrderBtn = document.getElementById('complete-order-btn')
-const payBtn = document.getElementById('pay-btn')
 const purchaseForm = document.getElementById('purchase-form')
+const cancelBtn = document.getElementById('cancel-btn')
+
 const thankYou = document.getElementById('thank-you')
 
 saladBtn.addEventListener('click', function() {
@@ -48,6 +49,10 @@ purchaseForm.addEventListener('submit', function(e) {
     Thanks, ${name}! Your order is on its way!
     `
     purchaseForm.reset()
+})
+
+cancelBtn.addEventListener('click', function(){
+    document.getElementById('modal').style.display = 'none'
 })
 
 function render() {

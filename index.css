@@ -184,8 +184,9 @@ main,
 }
 
 .complete-order-btn,
-#pay-btn {
-    margin-top: 46px;
+#pay-btn,
+#cancel-btn {
+    margin-bottom: 20px;
     background-color: #16DB99;
     color: white;
     text-align: center;
@@ -196,6 +197,11 @@ main,
     font-size: 24px;
     font-family: 'verdana';
     /* font-weight: 'bold'; */
+}
+
+.complete-order-btn,
+#pay-btn {
+    margin-top: 46px;
 }
 
 /* ------------------------------- MODAL ------------------------------- */
