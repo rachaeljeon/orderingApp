@@ -51,8 +51,11 @@ purchaseForm.addEventListener('submit', function(e) {
     purchaseForm.reset()
 })
 
-cancelBtn.addEventListener('click', function(){
+cancelBtn.addEventListener('click', function(e){
+
     document.getElementById('modal').style.display = 'none'
+    purchaseForm.reset()
+
 })
 
 function render() {
