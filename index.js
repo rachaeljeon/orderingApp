@@ -30,7 +30,6 @@ document.addEventListener('click', function(e) {
     
     if (e.target.id == 'salad-remove-btn') {
 
-        console.log("bye salad remove!")
 
         if (order['salad'].count == 1) {
             document.getElementById('salad-remove-btn').parentElement.parentElement.style.display = 'none'
@@ -60,12 +59,17 @@ document.addEventListener('click', function(e) {
         render()
     }
 
+    if ((order['salad'].count == 0) && (order['stew'].count == 0) && (order['champagne'].count ==0)) {
+        document.getElementById('display-order').style.display = 'none'
+    }
+
 })
 
 completeOrderBtn.addEventListener('click', function() {
 
     if ((order['salad'].count == 0) && (order['stew'].count == 0) && (order['stew'].count == 0)) {
         completeOrderBtn.disabled = false
+
     } else {
         modal.style.display = 'inline'
     }
